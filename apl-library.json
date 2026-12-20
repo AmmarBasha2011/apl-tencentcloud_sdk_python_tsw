@@ -1,0 +1,20 @@
+{
+  "name": "tencentcloud_sdk_python_tsw",
+  "package": "tencentcloud-sdk-python-tsw",
+  "version": "1.0.0",
+  "title": "مكتبة tencentcloud_sdk_python_tsw للغة APL",
+  "description": "مكتبة tencentcloud_sdk_python_tsw للغة APL. كلمات عربية للغة APL تلف حزمة tencentcloud.",
+  "entry": "tencentcloud_sdk_python_tsw_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tencentcloud-sdk-python-tsw"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tencentcloud_sdk_python_tsw"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tencentcloud_sdk_python_tsw"
+}
