@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة tencentcloud_sdk_python_tsw للغة APL
 
 مكتبة tencentcloud_sdk_python_tsw للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tencentcloud`.
